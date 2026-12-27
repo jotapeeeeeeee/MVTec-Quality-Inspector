@@ -1,0 +1,278 @@
+{
+  "sample_rate": 0.25,
+  "total_records": 22,
+  "audited": 9,
+  "consistent": 9,
+  "results": [
+    {
+      "timestamp": "2026-12-24T18:35:11.095516+00:00",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T04:39:58.505664+00:00",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T04:45:09.499415+00:00",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T04:45:21.310315+00:00",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T04:45:25.134371+00:00",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:55:58.554930+00:00",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T14:57:46.905023+00:00",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T15:55:13.383232+00:00",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "timestamp": "2026-12-25T16:18:57.856291+00:00",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "evaluation": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    }
+  ]
+}

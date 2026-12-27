@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+
+# Generated runtime data
+logs/
+*.log
+
+# Large datasets and archive downloads
+data/raw/
+*.tar
+*.tar.xz
+
+# ML training outputs can be restored or regenerated
+.next/
+node_modules/
+
+# Python build outputs
+dist/
+build/
+*.egg-info/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

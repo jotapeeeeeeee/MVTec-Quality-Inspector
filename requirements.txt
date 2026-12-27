@@ -1,0 +1,17 @@
+numpy
+Pillow
+scikit-learn
+pandas
+matplotlib
+joblib
+torch
+torchvision
+fastapi
+uvicorn
+python-multipart
+streamlit
+requests
+onnx
+onnxscript
+onnxruntime
+scipy
