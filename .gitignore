@@ -17,6 +17,11 @@ logs/
 
 # Large datasets and archive downloads
 data/raw/
+data/external/
+logs/*.jsonl
+*.tmp
+*.temp
+*.part
 *.tar
 *.tar.xz
 

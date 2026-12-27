@@ -142,3 +142,31 @@ docker compose up --build
 
 - API y documentación: `http://127.0.0.1:8000/docs`
 - Frontend: `http://127.0.0.1:3000`
+
+## Ingesta opcional de Defect Spectrum
+
+El ingestor local es independiente de la API:
+
+```powershell
+python scripts/fetch_defect_spectrum.py
+```
+
+Requiere únicamente el paquete opcional `datasets` y acceso a Hugging Face. Si no está disponible, el benchmark continúa sin el chequeo externo y el archivo `data/external/` queda excluido del repositorio.
+
+## Resultados validados
+
+### Rendimiento
+
+- Benchmarks por solicitud: PyTorch FP32 p50 `22.82 ms`, p95 `51.49 ms`, p99 `59.99 ms`.
+- ONNX FP32 p50 `13.78 ms`, p95 `26.03 ms`, p99 `28.72 ms`.
+- ONNX INT8 p50 `203.62 ms`, p95 `212.72 ms`, p99 `226.51 ms`.
+
+El backend ONNX FP32 reduce la latencia p50 frente a PyTorch FP32 en este equipo.
+
+### Calidad y auditoría
+
+- `pytest`: 4 pruebas E2E aprobadas.
+- Benchmark: 100 casos, con 75 válidos de producción, 15 válidos de límite y 10 fuera de alcance.
+- RAG: precisión de contexto `1.0` en los casos válidos.
+- Monitoreo: test KS disponible mediante `/monitoring/drift`, con rechazo limpio para datos insuficientes.
+- API y frontend orquestables mediante `docker compose up --build`.

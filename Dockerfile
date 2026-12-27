@@ -10,7 +10,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2
 COPY requirements.txt .
 RUN python -m pip install --upgrade pip && python -m pip install --no-cache-dir -r requirements.txt
 
-COPY . .
+COPY src ./src
+COPY artifacts ./artifacts
+COPY docs ./docs
+COPY app_demo.py ./
+COPY reports ./reports
+COPY README.md ./
 
 EXPOSE 8000
 

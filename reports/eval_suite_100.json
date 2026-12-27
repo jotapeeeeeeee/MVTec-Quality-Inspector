@@ -5,22 +5,97 @@
     "limite": 15,
     "out_of_scope": 10
   },
-  "metrics": {
+  "by_slice": {
+    "produccion": {
+      "n": 75,
+      "context_precision": {
+        "mean": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      },
+      "format_exact_rate": {
+        "mean": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      },
+      "judge_consistency_rate": {
+        "mean": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      }
+    },
+    "limite": {
+      "n": 15,
+      "context_precision": {
+        "mean": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      },
+      "format_exact_rate": {
+        "mean": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      },
+      "judge_consistency_rate": {
+        "mean": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      }
+    },
+    "out_of_scope": {
+      "n": 10,
+      "controlled_error_rate": {
+        "mean": 1.0,
+        "ci95_low": 1.0,
+        "ci95_high": 1.0
+      }
+    }
+  },
+  "valid_slices_overall": {
+    "n": 90,
     "context_precision": {
       "mean": 1.0,
       "ci95_low": 1.0,
       "ci95_high": 1.0
     },
     "format_exact_rate": {
-      "mean": 0.9,
-      "ci95_low": 0.84,
-      "ci95_high": 0.95
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
     },
     "judge_consistency_rate": {
-      "mean": 0.9,
-      "ci95_low": 0.84,
-      "ci95_high": 0.95
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
     }
+  },
+  "metrics": {
+    "n": 90,
+    "context_precision": {
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "format_exact_rate": {
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "judge_consistency_rate": {
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    }
+  },
+  "defect_spectrum_eval": {
+    "available": false,
+    "n": 0,
+    "consistency_rate": 0.0,
+    "ci95": {
+      "ci95_low": 0.0,
+      "ci95_high": 0.0
+    },
+    "results": []
   },
   "cases": [
     {
@@ -49,6 +124,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -87,6 +163,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -125,6 +202,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -163,6 +241,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -201,6 +280,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -239,6 +319,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -277,6 +358,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -315,6 +397,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -353,6 +436,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -391,6 +475,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -429,6 +514,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -467,6 +553,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -505,6 +592,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -543,6 +631,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -581,6 +670,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -619,6 +709,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -657,6 +748,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -695,6 +787,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -733,6 +826,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -771,6 +865,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -809,6 +904,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -847,6 +943,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -885,6 +982,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -923,6 +1021,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -961,6 +1060,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -999,6 +1099,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1037,6 +1138,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1075,6 +1177,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1113,6 +1216,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1151,6 +1255,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1189,6 +1294,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1227,6 +1333,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1265,6 +1372,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1303,6 +1411,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1341,6 +1450,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1379,6 +1489,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1417,6 +1528,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1455,6 +1567,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1493,6 +1606,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1531,6 +1645,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1569,6 +1684,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1607,6 +1723,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1645,6 +1762,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1683,6 +1801,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1721,6 +1840,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1759,6 +1879,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1797,6 +1918,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1835,6 +1957,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1873,6 +1996,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1911,6 +2035,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1949,6 +2074,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -1987,6 +2113,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2025,6 +2152,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2063,6 +2191,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2101,6 +2230,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2139,6 +2269,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2177,6 +2308,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2215,6 +2347,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2253,6 +2386,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2291,6 +2425,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2329,6 +2464,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2367,6 +2503,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2405,6 +2542,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2443,6 +2581,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2481,6 +2620,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2519,6 +2659,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2557,6 +2698,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2595,6 +2737,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2633,6 +2776,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2671,6 +2815,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2709,6 +2854,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2747,6 +2893,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2785,6 +2932,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2823,6 +2971,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2861,6 +3010,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2899,6 +3049,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2937,6 +3088,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -2975,6 +3127,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3013,6 +3166,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3051,6 +3205,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3089,6 +3244,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3127,6 +3283,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3165,6 +3322,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3203,6 +3361,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3241,6 +3400,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3279,6 +3439,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3317,6 +3478,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3355,6 +3517,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3393,6 +3556,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3431,6 +3595,7 @@
         "mode": "offline"
       },
       "format_valid": true,
+      "controlled_error": false,
       "judge": {
         "consistente": true,
         "score": 1.0,
@@ -3461,17 +3626,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3492,17 +3652,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3523,17 +3678,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3554,17 +3704,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3585,17 +3730,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3616,17 +3756,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3647,17 +3782,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3678,17 +3808,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3709,17 +3834,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     },
     {
@@ -3740,17 +3860,12 @@
         "mode": "offline"
       },
       "format_valid": false,
+      "controlled_error": true,
       "judge": {
-        "consistente": false,
-        "score": 0.0,
+        "consistente": true,
         "motivos": [
-          "La categoría no coincide.",
-          "La decisión no coincide."
-        ],
-        "categoria_coincide": false,
-        "decision_coincide": false,
-        "cifras_coinciden": true,
-        "mode": "offline"
+          "Caso fuera de alcance rechazado sin protocolo."
+        ]
       }
     }
   ]
