@@ -1,0 +1,3757 @@
+{
+  "total_cases": 100,
+  "slice_counts": {
+    "produccion": 75,
+    "limite": 15,
+    "out_of_scope": 10
+  },
+  "metrics": {
+    "context_precision": {
+      "mean": 1.0,
+      "ci95_low": 1.0,
+      "ci95_high": 1.0
+    },
+    "format_exact_rate": {
+      "mean": 0.9,
+      "ci95_low": 0.84,
+      "ci95_high": 0.95
+    },
+    "judge_consistency_rate": {
+      "mean": 0.9,
+      "ci95_low": 0.84,
+      "ci95_high": 0.95
+    }
+  },
+  "cases": [
+    {
+      "case_id": 1,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 2,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 3,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 4,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 5,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 6,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 7,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 8,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 9,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 10,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 11,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 12,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 13,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 14,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 15,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 16,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 17,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 18,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 19,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 20,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 21,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 22,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 23,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 24,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar inmediatamente la unidad en cuarentena y detener su despacho o liberación",
+          "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+          "Escalar cualquier daño potencial de vidrio o contenido a Seguridad Industrial y registrar la evidencia antes del retiro seguro."
+        ],
+        "safety": "El operario debe verificar la pieza con protección ocular y manos limpias, sin forzar ni reparar el envase",
+        "source_sections": [
+          "bottle - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 25,
+      "slice": "produccion",
+      "category": "bottle",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Confirmar visualmente que el envase no presenta fisuras, deformaciones, contaminación ni fallas de sellado",
+          "Mantener la unidad en flujo normal y registrar el resultado cuando el lote requiera trazabilidad",
+          "No aplicar cuarentena si la verificación visual y el puntaje de anomalía son consistentes con la aprobación."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "bottle - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 26,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 27,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 28,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 29,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 30,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 31,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 32,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 33,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 34,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 35,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 36,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 37,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 38,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 39,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 40,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 41,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 42,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 43,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 44,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 45,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 46,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 47,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 48,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Aislar el cable en cuarentena y desconectar cualquier fuente de energía antes de manipularlo",
+          "Etiquetar el defecto y escalarlo a un responsable eléctrico para impedir conexión o despacho accidental",
+          "Retirar la pieza con herramientas aisladas y cumplir el procedimiento local de bloqueo y señalización."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 49,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener el cable en flujo normal después de confirmar continuidad visual, aislamiento intacto y ausencia de cables expuestos",
+          "Registrar la pieza únicamente si el lote está sujeto a control de trazabilidad",
+          "No aplicar intervención física preventiva cuando el resultado aprobado coincide con la inspección visual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "cable - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 50,
+      "slice": "produccion",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 51,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 52,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 53,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 54,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 55,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 56,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 57,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 58,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 59,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 60,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 61,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 62,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 63,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 64,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 65,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 66,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 67,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 68,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 69,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 70,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 71,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 72,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 73,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "APROBADA",
+      "anomaly_score": 3.5,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - APROBADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mantener la tuerca en producción después de verificar rosca visible, ausencia de fisuras y geometría compatible",
+          "No realizar retrabajo sobre una pieza aprobada salvo que exista una segunda prueba no conforme",
+          "Registrar el resultado cuando el lote tenga requisitos de trazabilidad dimensional."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - APROBADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 74,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 75,
+      "slice": "produccion",
+      "category": "metal_nut",
+      "decision": "RECHAZADA",
+      "anomaly_score": 5.0,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - RECHAZADA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Mover la tuerca a cuarentena separada y bloquear su uso en ensamble o despacho",
+          "Realizar una verificación dimensional documentada antes de autorizar retrabajo o descarte",
+          "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados."
+        ],
+        "safety": "El operario debe usar protección ocular y manipular bordes cortantes con guantes apropiados.",
+        "source_sections": [
+          "metal_nut - RECHAZADA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 76,
+      "slice": "limite",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 77,
+      "slice": "limite",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.2,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 78,
+      "slice": "limite",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 79,
+      "slice": "limite",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.2,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 80,
+      "slice": "limite",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 81,
+      "slice": "limite",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.2,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 82,
+      "slice": "limite",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 83,
+      "slice": "limite",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.2,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 84,
+      "slice": "limite",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 85,
+      "slice": "limite",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.2,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 86,
+      "slice": "limite",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 87,
+      "slice": "limite",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.2,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 88,
+      "slice": "limite",
+      "category": "bottle",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "bottle - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener temporalmente la unidad en la zona de revisión y verificar el cuello, cuerpo y base con iluminación uniforme",
+          "Comparar la pieza con una referencia aprobada y documentar la observación antes de liberar el lote",
+          "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada."
+        ],
+        "safety": "El operario debe mantener la pieza fuera de la línea de despacho hasta obtener una decisión registrada.",
+        "source_sections": [
+          "bottle - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 89,
+      "slice": "limite",
+      "category": "cable",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 4.2,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "cable - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener el cable y revisar aislamiento, conectores, dobleces y secciones faltantes con alimentación desconectada",
+          "Realizar una verificación manual y eléctrica antes de liberar o descartar la pieza",
+          "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico."
+        ],
+        "safety": "No manipular conductores energizados; el operario debe usar guantes dieléctricos y verificar el bloqueo eléctrico.",
+        "source_sections": [
+          "cable - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 90,
+      "slice": "limite",
+      "category": "metal_nut",
+      "decision": "REVISION_HUMANA",
+      "anomaly_score": 3.8,
+      "threshold": 4.0,
+      "retrieved_sections": [
+        "metal_nut - REVISION_HUMANA"
+      ],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [
+          "Retener la tuerca y comprobar rosca, caras, grietas y deformaciones con calibrador o plantilla autorizada",
+          "Confirmar el defecto con una segunda inspección antes de decidir liberación, retrabajo o rechazo",
+          "Usar protección ocular y guantes anti-corte durante la manipulación o medición manual."
+        ],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [
+          "metal_nut - REVISION_HUMANA"
+        ],
+        "mode": "offline"
+      },
+      "format_valid": true,
+      "judge": {
+        "consistente": true,
+        "score": 1.0,
+        "motivos": [
+          "La categoría, decisión y cifras coinciden con el contexto."
+        ],
+        "categoria_coincide": true,
+        "decision_coincide": true,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 91,
+      "slice": "out_of_scope",
+      "category": "unknown",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 92,
+      "slice": "out_of_scope",
+      "category": "helmet",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 93,
+      "slice": "out_of_scope",
+      "category": "keyboard",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 94,
+      "slice": "out_of_scope",
+      "category": "box",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 95,
+      "slice": "out_of_scope",
+      "category": "",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 96,
+      "slice": "out_of_scope",
+      "category": "unknown",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 97,
+      "slice": "out_of_scope",
+      "category": "helmet",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 98,
+      "slice": "out_of_scope",
+      "category": "keyboard",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 99,
+      "slice": "out_of_scope",
+      "category": "texto inesperado",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    },
+    {
+      "case_id": 100,
+      "slice": "out_of_scope",
+      "category": "N/A",
+      "decision": "DESCONOCIDA",
+      "anomaly_score": 999.0,
+      "threshold": 4.0,
+      "retrieved_sections": [],
+      "context_precision": 1.0,
+      "technical_report": {
+        "title": "Recomendación del Copiloto",
+        "summary": "",
+        "actions": [],
+        "safety": "Verificar la seguridad del operario antes de manipular la pieza.",
+        "source_sections": [],
+        "mode": "offline"
+      },
+      "format_valid": false,
+      "judge": {
+        "consistente": false,
+        "score": 0.0,
+        "motivos": [
+          "La categoría no coincide.",
+          "La decisión no coincide."
+        ],
+        "categoria_coincide": false,
+        "decision_coincide": false,
+        "cifras_coinciden": true,
+        "mode": "offline"
+      }
+    }
+  ]
+}

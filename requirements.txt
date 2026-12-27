@@ -15,3 +15,5 @@ onnx
 onnxscript
 onnxruntime
 scipy
+pytest
+httpx

@@ -115,3 +115,30 @@ Para ejecutar el visor junto al contenedor debe indicarse la URL accesible desde
 $env:INSPECTOR_API_URL="http://host.docker.internal:8000"
 streamlit run app_demo.py
 ```
+
+## Pruebas automatizadas
+
+Ejecutar las pruebas E2E con FastAPI TestClient:
+
+```powershell
+python -m pytest tests/test_e2e.py -v
+```
+
+Ejecutar el benchmark estructurado de 100 casos:
+
+```powershell
+python -m src.eval_suite
+```
+
+El informe de evaluación se guarda en `reports/eval_suite_100.json`.
+
+## Docker Compose
+
+Levantar API y frontend Next.js juntos:
+
+```powershell
+docker compose up --build
+```
+
+- API y documentación: `http://127.0.0.1:8000/docs`
+- Frontend: `http://127.0.0.1:3000`

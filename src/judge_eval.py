@@ -19,6 +19,42 @@ LOG_PATH = PROJECT_ROOT / "logs" / "predictions.jsonl"
 REPORT_PATH = PROJECT_ROOT / "reports" / "judge_audit.json"
 
 
+def validar_formato_exacto(reporte: dict) -> bool:
+    if not isinstance(reporte, dict):
+        return False
+
+    actions = reporte.get("actions")
+    if isinstance(actions, list):
+        if len(actions) != 3:
+            return False
+        if any(not isinstance(action, str) or not action.strip() for action in actions):
+            return False
+    elif isinstance(actions, str):
+        bullet_lines = [
+            line.strip()
+            for line in actions.splitlines()
+            if line.strip().startswith(("-", "*"))
+        ]
+        if len(bullet_lines) != 3:
+            return False
+    else:
+        return False
+
+    safety = reporte.get("safety")
+    if not isinstance(safety, str) or not safety.strip():
+        return False
+
+    rendered = json.dumps(reporte, ensure_ascii=False).lower()
+    redundant_patterns = (
+        r"(puntaje|umbral|score|threshold)[^\n,}]*\d",
+        r"\d+\.\d{4,}",
+    )
+    if any(re.search(pattern, rendered) for pattern in redundant_patterns):
+        return False
+
+    return True
+
+
 def _call_judge(contexto: dict, reporte: dict) -> dict:
     api_key = os.getenv("OPENAI_API_KEY")
     if not api_key:
