@@ -1,8 +1,8 @@
 import argparse
+from collections.abc import Sequence
 import json
-import random
 from pathlib import Path
-from typing import Sequence
+import random
 
 import matplotlib.pyplot as plt
 import numpy as np
@@ -20,6 +20,7 @@ from .config import (
     RANDOM_STATE,
     REPORTS_DIR,
     SPLITS_DIR,
+    resolve_project_path,
 )
 from .preprocessing import load_rgb_tensor
 
@@ -106,8 +107,8 @@ def load_split_paths(category: str) -> tuple[list[Path], list[Path]]:
             f"Falta {split_path}. Ejecuta primero train_pca para generar los splits."
         )
     split_doc = json.loads(split_path.read_text(encoding="utf-8"))
-    train_paths = [Path(path) for path in split_doc["train"]]
-    val_paths = [Path(path) for path in split_doc["val_good"]]
+    train_paths = [resolve_project_path(path) for path in split_doc["train"]]
+    val_paths = [resolve_project_path(path) for path in split_doc["val_good"]]
     if not train_paths or not val_paths:
         raise ValueError(f"El split de {category} no contiene train y val_good")
     return train_paths, val_paths

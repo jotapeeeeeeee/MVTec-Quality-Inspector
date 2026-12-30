@@ -1,7 +1,7 @@
 import argparse
+from collections.abc import Sequence
 import json
 from pathlib import Path
-from typing import Sequence
 
 import joblib
 import numpy as np
@@ -12,6 +12,7 @@ from .config import (
     ARTIFACTS_DIR,
     CATEGORIES,
     DEFAULT_IMG_SIZE,
+    PROJECT_ROOT,
     RANDOM_STATE,
     RAW_DATA_DIR,
     SPLITS_DIR,
@@ -20,6 +21,14 @@ from .preprocessing import load_many
 
 
 SUPPORTED_EXTENSIONS = {".png", ".jpg", ".jpeg"}
+
+
+def _to_portable_path(path: Path) -> str:
+    resolved = path.resolve()
+    try:
+        return resolved.relative_to(PROJECT_ROOT).as_posix()
+    except ValueError:
+        return resolved.as_posix()
 
 
 def image_files(folder: Path) -> list[Path]:
@@ -42,7 +51,12 @@ def test_image_files(test_dir: Path) -> list[Path]:
     )
 
 
-def train_category(category: str, img_size: int, n_components: float, percentile: float) -> dict:
+def train_category(
+    category: str,
+    img_size: int,
+    n_components: float,
+    percentile: float,
+) -> dict:
     good_dir = RAW_DATA_DIR / category / "train" / "good"
     if not good_dir.is_dir():
         raise FileNotFoundError(f"No existe la carpeta requerida: {good_dir}")
@@ -62,12 +76,15 @@ def train_category(category: str, img_size: int, n_components: float, percentile
     split_doc = {
         "category": category,
         "random_state": RANDOM_STATE,
-        "train": [str(path.resolve()) for path in train_paths],
-        "val_good": [str(path.resolve()) for path in val_paths],
-        "test": [str(path.resolve()) for path in test_image_files(RAW_DATA_DIR / category / "test")],
+        "train": [_to_portable_path(path) for path in train_paths],
+        "val_good": [_to_portable_path(path) for path in val_paths],
+        "test": [
+            _to_portable_path(path)
+            for path in test_image_files(RAW_DATA_DIR / category / "test")
+        ],
     }
     split_path = SPLITS_DIR / f"{category}_splits.json"
-    split_path.write_text(json.dumps(split_doc, indent=2), encoding="utf-8")
+    split_path.write_text(json.dumps(split_doc, indent=2) + "\n", encoding="utf-8")
 
     train_matrix, _ = load_many(train_paths, img_size)
     mean = train_matrix.mean(axis=0).astype(np.float32)

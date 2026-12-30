@@ -20,7 +20,7 @@ def extract_text(record: dict) -> str | None:
         value = record.get(key)
         if isinstance(value, str) and value.strip():
             return value.strip()
-    for key, value in record.items():
+    for value in record.values():
         if isinstance(value, dict):
             nested = extract_text(value)
             if nested:
