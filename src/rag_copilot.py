@@ -99,7 +99,7 @@ class ManualRetriever:
             scored = [
                 (idx, float(score))
                 for idx, score in enumerate(sims)
-                if float(score) > 0.05
+                if float(score) > 0.0
             ]
         else:
             q_tokens = set(_tokenize(query))
@@ -112,7 +112,7 @@ class ManualRetriever:
                 cosine = len(q_tokens & doc_tokens) / math.sqrt(
                     len(q_tokens) * len(doc_tokens)
                 )
-                if cosine > 0.05:
+                if cosine > 0.0:
                     scored.append((idx, cosine))
         scored.sort(key=lambda item: item[1], reverse=True)
         return scored
