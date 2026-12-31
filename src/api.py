@@ -72,7 +72,10 @@ def _load_models() -> None:
         artifact_path = ARTIFACTS_DIR / f"{category}_features.joblib"
         if not artifact_path.exists():
             continue
-        loaded_models[category] = joblib.load(artifact_path)
+        try:
+            loaded_models[category] = joblib.load(artifact_path)
+        except Exception as exc:
+            logger.warning("No se pudo cargar %s (%s); omitiendo.", artifact_path.name, exc)
 
     if not loaded_models:
         return
@@ -94,7 +97,7 @@ def _load_models() -> None:
                 str(model_path),
                 providers=["CPUExecutionProvider"],
             )
-        except (ImportError, FileNotFoundError) as exc:
+        except Exception as exc:
             logger.warning("Backend ONNX no disponible (%s); usando PyTorch.", exc)
             active_backend = "pytorch"
 
@@ -102,12 +105,16 @@ def _load_models() -> None:
         for category in loaded_models:
             loaded_sessions[category] = shared_session
     else:
-        from .train_features import FeatureExtractor
+        try:
+            from .train_features import FeatureExtractor
 
-        shared_extractor = FeatureExtractor().to(loaded_device)
-        shared_extractor.eval()
-        for category in loaded_models:
-            loaded_extractors[category] = shared_extractor
+            shared_extractor = FeatureExtractor().to(loaded_device)
+            shared_extractor.eval()
+            for category in loaded_models:
+                loaded_extractors[category] = shared_extractor
+        except Exception as exc:
+            logger.warning("Extractor PyTorch no disponible (%s); deshabilitando modelos.", exc)
+            loaded_models.clear()
 
 
 @asynccontextmanager
@@ -165,7 +172,7 @@ def _create_heatmap_overlay(
     original: Image.Image,
     patch_distances: Any,
 ) -> Image.Image:
-    import matplotlib.cm as cm
+    import matplotlib
     import numpy as np
 
     clipped = np.clip(
@@ -177,12 +184,11 @@ def _create_heatmap_overlay(
     low = float(grid_array.min())
     span = float(grid_array.max() - low)
     normalized = np.zeros_like(grid_array) if span <= 1e-12 else (grid_array - low) / span
-    heatmap_rgba = cm.hot(normalized)
+    heatmap_rgba = matplotlib.colormaps["hot"](normalized)
     heatmap = Image.fromarray(
-        np.clip(heatmap_rgba[:, :, :3] * 255.0, 0, 255).astype(np.uint8),
-        "RGB",
+        np.clip(heatmap_rgba[:, :, :3] * 255.0, 0, 255).astype(np.uint8)
     )
-    return Image.blend(original.convert("RGB"), heatmap, alpha=0.55)
+    return Image.blend(original.convert("RGB"), heatmap.convert("RGB"), alpha=0.55)
 
 
 def _append_log(record: dict) -> None:
