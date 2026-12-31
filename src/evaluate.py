@@ -1,6 +1,6 @@
 import argparse
+from collections.abc import Sequence
 from pathlib import Path
-from typing import Sequence
 
 import joblib
 import matplotlib.pyplot as plt
@@ -170,14 +170,12 @@ def evaluate_category(
         raise FileNotFoundError(
             f"Falta el artefacto {artifact_path}. Ejecuta primero train_pca."
         )
-    if model_type == "pca":
-        artifact = joblib.load(artifact_path)
-    elif model_type == "features":
+    if model_type in {"pca", "features"}:
         artifact = joblib.load(artifact_path)
     else:
         import torch
 
-        artifact = torch.load(artifact_path, map_location="cpu", weights_only=False)
+        artifact = torch.load(artifact_path, map_location="cpu", weights_only=True)
     threshold = float(artifact["threshold"])
     test_dir = RAW_DATA_DIR / category / "test"
     if not test_dir.is_dir():
@@ -283,10 +281,7 @@ def plot_phase2_diagnostics(category_results: dict, output_path: Path) -> None:
             for index, defect_type in enumerate(defect_types)
             if defect_type in difficult_defects
         ]
-        if matching:
-            index = max(matching, key=lambda item: float(scores[item]))
-        else:
-            index = int(np.argmax(scores))
+        index = max(matching, key=lambda item: float(scores[item])) if matching else int(np.argmax(scores))
         examples.append((
             category,
             defect_types[index],
@@ -395,10 +390,7 @@ def plot_phase3_diagnostics(category_results: dict, output_path: Path) -> None:
             for index, defect_type in enumerate(defect_types)
             if defect_type in difficult_defects
         ]
-        if matching:
-            index = max(matching, key=lambda item: float(scores[item]))
-        else:
-            index = int(np.argmax(scores))
+        index = max(matching, key=lambda item: float(scores[item])) if matching else int(np.argmax(scores))
         examples.append((
             category,
             defect_types[index],

@@ -87,7 +87,7 @@ def bootstrap_ci(values: list[float], iterations: int = 500) -> dict:
     if not values:
         return {"mean": 0.0, "ci95_low": 0.0, "ci95_high": 0.0}
 
-    rng = random.Random(42)
+    rng = random.Random(42)  # noqa: S311
     means = []
     for _ in range(iterations):
         sample = [
@@ -98,7 +98,7 @@ def bootstrap_ci(values: list[float], iterations: int = 500) -> dict:
     means.sort()
 
     def percentile(percentile_value: float) -> float:
-        index = int(round((len(means) - 1) * percentile_value))
+        index = round((len(means) - 1) * percentile_value)
         return means[max(0, min(index, len(means) - 1))]
 
     return {
@@ -160,7 +160,7 @@ def defect_spectrum_eval(retriever: ManualRetriever) -> dict:
             "results": [],
         }
 
-    rng = random.Random(42)
+    rng = random.Random(42)  # noqa: S311
     sample = rng.sample(records, min(30, len(records)))
     outcomes = []
     results = []

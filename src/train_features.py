@@ -1,18 +1,24 @@
 import argparse
+from collections.abc import Sequence
 import json
 from pathlib import Path
-from typing import Sequence
 
 import joblib
 import numpy as np
-import torch
-import torch.nn.functional as F
 from PIL import Image
 from sklearn.neighbors import NearestNeighbors
+import torch
+import torch.nn.functional as F
 from torchvision import models
 from torchvision.models import ResNet18_Weights
 
-from .config import ARTIFACTS_DIR, CATEGORIES, RANDOM_STATE, SPLITS_DIR
+from .config import (
+    ARTIFACTS_DIR,
+    CATEGORIES,
+    RANDOM_STATE,
+    SPLITS_DIR,
+    resolve_project_path,
+)
 from .preprocessing import validate_image_path
 
 
@@ -64,16 +70,13 @@ def select_device() -> torch.device:
 def load_feature_tensor(path: Path, img_size: int = 256) -> torch.Tensor:
     validate_image_path(path)
     with Image.open(path) as image:
-        rgb = image.convert("RGB").resize(
-            (img_size, img_size), Image.Resampling.BILINEAR
-        )
-        return pil_to_feature_tensor(rgb, img_size)
+        return pil_to_feature_tensor(image, img_size)
 
 
 def pil_to_feature_tensor(image: Image.Image, img_size: int = 256) -> torch.Tensor:
-    rgb = image.convert("RGB").resize(
-        (img_size, img_size), Image.Resampling.BILINEAR
-    )
+    rgb = image if image.mode == "RGB" else image.convert("RGB")
+    if rgb.size != (img_size, img_size):
+        rgb = rgb.resize((img_size, img_size), Image.Resampling.BILINEAR)
     array = np.asarray(rgb, dtype=np.float32) / 255.0
     array = (array - IMAGENET_MEAN) / IMAGENET_STD
     return torch.from_numpy(array).permute(2, 0, 1).unsqueeze(0)
@@ -83,7 +86,7 @@ def add_spatial_coordinates(
     embeddings: np.ndarray,
     spatial_weight: float,
 ) -> np.ndarray:
-    height, width, channels = embeddings.shape
+    height, width, _ = embeddings.shape
     ys = np.linspace(-1.0, 1.0, height, dtype=np.float32)[:, None]
     xs = np.linspace(-1.0, 1.0, width, dtype=np.float32)[None, :]
     y_grid = np.broadcast_to(ys, (height, width))[..., None]
@@ -123,10 +126,12 @@ def train_category(
 ) -> dict:
     split_path = SPLITS_DIR / f"{category}_splits.json"
     if not split_path.exists():
-        raise FileNotFoundError(f"Falta el split {split_path}. Ejecuta train_pca primero.")
+        raise FileNotFoundError(
+            f"Falta el split {split_path}. Ejecuta train_pca primero."
+        )
     split = json.loads(split_path.read_text(encoding="utf-8"))
-    train_paths = [Path(path) for path in split["train"]]
-    val_paths = [Path(path) for path in split["val_good"]]
+    train_paths = [resolve_project_path(path) for path in split["train"]]
+    val_paths = [resolve_project_path(path) for path in split["val_good"]]
     if not train_paths or not val_paths:
         raise ValueError(f"El split de {category} no contiene train y val_good")
 

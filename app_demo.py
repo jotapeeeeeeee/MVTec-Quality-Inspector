@@ -1,4 +1,5 @@
 import base64
+import html
 import os
 from pathlib import Path
 
@@ -6,16 +7,16 @@ import matplotlib.pyplot as plt
 import requests
 import streamlit as st
 
+from src.ui_formatting import (
+    format_copilot_card_html,
+    format_decision_card_html,
+    format_stats_cards_html,
+)
+
 
 API_URL = os.getenv("INSPECTOR_API_URL", "http://127.0.0.1:8000").rstrip("/")
 CATEGORIES = ("bottle", "cable", "metal_nut")
 PROJECT_ROOT = Path(__file__).resolve().parent
-
-DECISION_LABELS = {
-    "APROBADA": "Aprobada",
-    "REVISION_HUMANA": "Revisión humana",
-    "RECHAZADA": "Rechazada",
-}
 
 CATEGORY_LABELS = {
     "bottle": "Botella",
@@ -35,17 +36,8 @@ VNG_PRIMARY_FOREGROUND = "#ffffff"
 
 
 def render_stats_cards(cards: list[tuple[str, str]]) -> None:
-    items = "".join(
-        (
-            '<div class="stats-card">'
-            f'<span class="stats-label">{label}</span>'
-            f'<span class="stats-value">{value}</span>'
-            "</div>"
-        )
-        for label, value in cards
-    )
     st.markdown(
-        f'<div class="stats-grid">{items}</div>',
+        format_stats_cards_html(cards),
         unsafe_allow_html=True,
     )
 
@@ -325,7 +317,7 @@ st.markdown(
     """
     + "".join(
         (
-            f'<span class="flip-word">'
+            '<span class="flip-word">'
             + "".join(
                 f'<span class="flip-char" style="--flip-index:{index}">{char}</span>'
                 if char != " "
@@ -427,40 +419,16 @@ with tab_inspect:
             card_color = "#C53030"
 
         st.markdown(
-            f"""
-            <div class="status-card" style="--status-color:{card_color};">
-                <div>
-                    <strong>{DECISION_LABELS.get(decision, decision)}</strong>
-                </div>
-                <div>Puntaje de anomalía: <b>{(result["anomaly_score"] / result["threshold"] * 100.0 if result["threshold"] > 0 else 0):.1f}%</b> |
-                     Umbral: <b>100.0%</b> |
-                     Latencia: <b>{result["latency_ms"] / 1000:.3f} s</b></div>
-            </div>
-            """,
+            format_decision_card_html(result, card_color),
             unsafe_allow_html=True,
         )
 
         technical_report = result.get("technical_report")
         retrieved_sections = result.get("retrieved_manual_sections", [])
         if technical_report:
-            actions = "".join(
-                f"<li>{action}</li>"
-                for action in technical_report.get("actions", [])[:3]
-            )
-            source_sections = ", ".join(
-                section["section"] for section in retrieved_sections
-            )
             st.subheader("Recomendación del Copiloto (RAG)")
             st.markdown(
-                f"""
-                <div class="status-card" style="--status-color:#2563EB;">
-                    <strong>{technical_report.get("title", "Recomendación técnica")}</strong>
-                    <b>Acciones recomendadas</b>
-                    <ul>{actions}</ul>
-                    <p><b>Seguridad:</b> {technical_report.get("safety", "")}</p>
-                    <p><b>Sección aplicada:</b> {source_sections}</p>
-                </div>
-                """,
+                format_copilot_card_html(technical_report, retrieved_sections),
                 unsafe_allow_html=True,
             )
 
@@ -524,11 +492,11 @@ with tab_monitoring:
         status_color = "#F59E0B"
         status_label = DRIFT_LABELS["INSUFICIENTES_DATOS"]
     p_value = report["drift"]["p_value"]
-    p_text = "N/D" if p_value is None else f"{p_value:.6f}"
+    p_text = "N/D" if p_value is None else f"{float(p_value):.6f}"
     st.markdown(
-        f'<div class="status-card" style="--status-color:{status_color};">'
-        f"<strong>{status_label}</strong>"
-        f"<div style='margin-top:8px'><b>Valor p de Kolmogorov-Smirnov:</b> {p_text}</div>"
+        f'<div class="status-card" style="--status-color:{html.escape(status_color, quote=True)};">'
+        f"<strong>{html.escape(status_label, quote=True)}</strong>"
+        f"<div style='margin-top:8px'><b>Valor p de Kolmogorov-Smirnov:</b> {html.escape(p_text, quote=True)}</div>"
         "</div>",
         unsafe_allow_html=True,
     )
@@ -579,3 +547,4 @@ with tab_monitoring:
     axes[1].grid(alpha=0.25)
     fig.tight_layout()
     st.pyplot(fig)
+    plt.close(fig)

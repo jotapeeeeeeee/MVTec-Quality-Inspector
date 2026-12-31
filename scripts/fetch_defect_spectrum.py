@@ -1,6 +1,7 @@
 import json
-import sys
+import os
 from pathlib import Path
+import sys
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -13,6 +14,7 @@ OUTPUT_PATH = (
 )
 TARGET_CATEGORIES = ("bottle", "cable", "metal_nut")
 MAX_EXAMPLES = 150
+DEFECT_SPECTRUM_REVISION = "a00e814"
 
 
 def extract_text(record: dict) -> str | None:
@@ -20,7 +22,7 @@ def extract_text(record: dict) -> str | None:
         value = record.get(key)
         if isinstance(value, str) and value.strip():
             return value.strip()
-    for key, value in record.items():
+    for value in record.values():
         if isinstance(value, dict):
             nested = extract_text(value)
             if nested:
@@ -49,9 +51,11 @@ def main() -> int:
         print(f"Detalle: {exc}")
         return 2
 
+    revision = os.getenv("DEFECT_SPECTRUM_REVISION", DEFECT_SPECTRUM_REVISION)
     try:
         dataset = load_dataset(
             "DefectSpectrum/Defect_Spectrum",
+            revision=revision,
             split="train",
             streaming=True,
         )

@@ -1,24 +1,28 @@
 import argparse
+from collections.abc import Sequence
 import json
-from pathlib import Path
-from typing import Sequence
 
 import pandas as pd
 import torch
 
-from .config import CATEGORIES, RANDOM_STATE, REPORTS_DIR, SPLITS_DIR
+from .config import (
+    ARTIFACTS_DIR,
+    CATEGORIES,
+    RANDOM_STATE,
+    REPORTS_DIR,
+    SPLITS_DIR,
+    resolve_project_path,
+)
 from .preprocessing import load_rgb_tensor
 from .train_cae import ConvAutoencoder, reconstruction_loss, select_device, set_reproducibility
 
 
 def load_loss_history(category: str) -> dict:
-    import joblib
-
-    artifact_path = Path(__file__).resolve().parents[1] / "artifacts" / f"{category}_cae.pt"
+    artifact_path = ARTIFACTS_DIR / f"{category}_cae.pt"
     if not artifact_path.exists():
         raise FileNotFoundError(f"Falta el artefacto CAE: {artifact_path}")
 
-    artifact = torch.load(artifact_path, map_location="cpu", weights_only=False)
+    artifact = torch.load(artifact_path, map_location="cpu", weights_only=True)
     train_losses = [float(value) for value in artifact["train_losses"]]
     val_losses = [float(value) for value in artifact["val_losses"]]
     if not train_losses or not val_losses:
@@ -58,7 +62,7 @@ def load_loss_history(category: str) -> dict:
 def overfit_single_batch(category: str, iterations: int, learning_rate: float) -> dict:
     split_path = SPLITS_DIR / f"{category}_splits.json"
     split = json.loads(split_path.read_text(encoding="utf-8"))
-    train_paths = [Path(path) for path in split["train"]]
+    train_paths = [resolve_project_path(path) for path in split["train"]]
     if len(train_paths) < 10:
         raise ValueError(f"{category} tiene menos de 10 imagenes de entrenamiento")
 
@@ -74,7 +78,7 @@ def overfit_single_batch(category: str, iterations: int, learning_rate: float) -
 
     model.train()
     initial_loss = None
-    for iteration in range(iterations):
+    for _ in range(iterations):
         optimizer.zero_grad(set_to_none=True)
         reconstruction = model(images)
         loss = reconstruction_loss(reconstruction, images)

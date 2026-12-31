@@ -1,19 +1,21 @@
 import argparse
 import asyncio
 import json
+import logging
 import os
+from pathlib import Path
 import random
 import re
-import urllib.request
-from pathlib import Path
 
 from .rag_copilot import (
     ManualRetriever,
     chunk_manual,
     generar_reporte_tecnico,
+    openai_json_chat,
 )
 
 
+logger = logging.getLogger(__name__)
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 LOG_PATH = PROJECT_ROOT / "logs" / "predictions.jsonl"
 REPORT_PATH = PROJECT_ROOT / "reports" / "judge_audit.json"
@@ -49,15 +51,11 @@ def validar_formato_exacto(reporte: dict) -> bool:
         r"(puntaje|umbral|score|threshold)[^\n,}]*\d",
         r"\d+\.\d{4,}",
     )
-    if any(re.search(pattern, rendered) for pattern in redundant_patterns):
-        return False
-
-    return True
+    return not any(re.search(pattern, rendered) for pattern in redundant_patterns)
 
 
 def _call_judge(contexto: dict, reporte: dict) -> dict:
-    api_key = os.getenv("OPENAI_API_KEY")
-    if not api_key:
+    if not os.getenv("OPENAI_API_KEY"):
         return evaluar_consistencia_factual(contexto, reporte)
 
     prompt = (
@@ -67,36 +65,18 @@ def _call_judge(contexto: dict, reporte: dict) -> dict:
         f"CONTEXTO={json.dumps(contexto, ensure_ascii=False)}\n"
         f"REPORTE={json.dumps(reporte, ensure_ascii=False)}"
     )
-    payload = {
-        "model": os.getenv("OPENAI_MODEL", "gpt-4o-mini"),
-        "temperature": 0.0,
-        "max_tokens": 180,
-        "messages": [
-            {
-                "role": "system",
-                "content": (
-                    "Eres un juez factual local. No infieras datos ausentes "
-                    "y verifica categoría, decisión y cifras."
-                ),
-            },
-            {"role": "user", "content": prompt},
-        ],
-        "response_format": {"type": "json_object"},
-    }
-    request = urllib.request.Request(
-        "https://api.openai.com/v1/chat/completions",
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-        },
-        method="POST",
-    )
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            result = json.loads(response.read().decode("utf-8"))
-        return json.loads(result["choices"][0]["message"]["content"])
-    except Exception:
+        return openai_json_chat(
+            system_prompt=(
+                "Eres un juez factual local. No infieras datos ausentes "
+                "y verifica categoría, decisión y cifras."
+            ),
+            user_prompt=prompt,
+            temperature=0.0,
+            max_tokens=180,
+        )
+    except Exception as exc:
+        logger.warning("Fallo consulta LLM en juez factual; usando juez determinista: %s", exc)
         return evaluar_consistencia_factual(contexto, reporte)
 
 
@@ -111,16 +91,8 @@ def evaluar_consistencia_factual(contexto: dict, reporte: dict) -> dict:
     score_matches = True
     if score is not None:
         rendered_score = f"{float(score):.6f}"
-        source_sections = " ".join(
-            str(section).lower()
-            for section in reporte.get("source_sections", [])
-        )
         numeric_claims_in_report = bool(re.search(r"-?\d+(?:\.\d+)?", text))
-        score_matches = (
-            rendered_score in text
-            or (not numeric_claims_in_report and not source_sections)
-            or (not numeric_claims_in_report)
-        )
+        score_matches = rendered_score in text or not numeric_claims_in_report
 
     consistent = category_matches and decision_matches and score_matches
     motivos = []
@@ -159,7 +131,7 @@ def spot_check(sample_rate: float = 0.25) -> dict:
                 except json.JSONDecodeError:
                     continue
 
-    rng = random.Random(42)
+    rng = random.Random(42)  # noqa: S311
     sample = [
         record
         for record in records
