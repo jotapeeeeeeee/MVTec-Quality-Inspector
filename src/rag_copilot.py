@@ -178,7 +178,7 @@ def openai_json_chat(
         ],
         "response_format": {"type": "json_object"},
     }
-    request = urllib.request.Request(  # noqa: S310
+    request = urllib.request.Request(  # noqa: S310  # nosec B310
         endpoint,
         data=json.dumps(payload).encode("utf-8"),
         headers={
@@ -187,7 +187,7 @@ def openai_json_chat(
         },
         method="POST",
     )
-    with urllib.request.urlopen(request, timeout=30) as response:  # noqa: S310
+    with urllib.request.urlopen(request, timeout=30) as response:  # noqa: S310  # nosec B310
         result = json.loads(response.read().decode("utf-8"))
     content = result["choices"][0]["message"]["content"]
     return json.loads(content)
